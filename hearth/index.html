@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hearth: a kitchen wall calendar</title>
+<meta name="description" content="hearth is a self-hosted, wall-mounted family calendar display for Raspberry Pi. It shows your Google Calendar read-only.">
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="./">hearth</a><a href="privacy.html">Privacy policy</a></nav>
+<div class="card">
+<h1>hearth</h1>
+<p class="dim">A wall-mounted kitchen calendar for a Raspberry Pi and a 1080p monitor.</p>
+
+<p>hearth shows a family's Google Calendar on a screen in the kitchen: a week view by default, plus day and month views you can switch to by voice through Home Assistant, Google Home or Alexa. It is large, high-contrast and readable from across the room, and it dims at night.</p>
+
+<h2>What it does</h2>
+<ul>
+<li>Displays events from your Google Calendars. It is <b>display-only</b>: it never creates, edits or deletes events.</li>
+<li>Switches between day, week and month views by voice, and turns the screen off when nobody is around.</li>
+<li>Runs entirely on a device you own. There is no hearth cloud service, account system or analytics.</li>
+</ul>
+
+<h2>Google account access</h2>
+<p>hearth is self-hosted: each person runs their own copy with their own Google Cloud OAuth client. When you sign in with Google, hearth requests only <b>read-only</b> Calendar access (<code>calendar.readonly</code>) and your email address (to show which account is linked). See the <a href="privacy.html">privacy policy</a> for exactly what is stored and how to revoke access.</p>
+
+<h2>Source and setup</h2>
+<p>Setup instructions (Raspberry Pi, kiosk mode, Home Assistant, Google Home and Alexa) are in the project's <code>docs/SETUP.md</code>.</p>
+
+<footer>hearth is a personal, non-commercial project by Octane Dynamics.</footer>
+</div></main></body></html>
